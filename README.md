@@ -190,10 +190,9 @@ Research and development of AI agents using reasoning models and Model Context P
 
 <p align="center">
   <img
-    height="180em"
-    src="https://TU-DOMINIO-VERCEL/api?username=AlexisArteaga13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
-    alt="AlexisArteaga13 GitHub Stats"
-  />
+  height="180em"
+  src="https://github-readme-stats-tan-three-86.vercel.app/api?username=AlexisArteaga13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
+/>
   <img
     height="180em"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexisArteaga13&layout=compact&theme=tokyonight&hide_border=true"
